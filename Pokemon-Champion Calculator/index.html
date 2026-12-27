@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Emerald Calculator</title>
+
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/homepagestyle.css">
+<script src="script/script.js"></script>
+<script src="script/header-script.js"></script>
+</head>
+<body>
+
+    <header>
+        <!-- Had tojump through some hoops but this will give us a pokeball themed header
+         Basically the black ball will meet about 50% in the middle of the top and bottom header -->
+        <div class="top-header">
+
+            <div class="pokeball-circle"></div>
+            <h1>· Champion Calculator ·</h1>
+        </div>
+        <div class="bottom-buttons">
+            <div class="dropdown">
+
+                <!-- This button will drop down a list of generations to help a user navigate the home page -->
+    <button id="generationBtn" class="generationBtn"
+        onclick="toggleGenerationMenu()">
+    Generation
+</button>
+
+
+    <div class="dropdown-content" id="generationMenu">
+        <a href="#gen1">Gen 1</a>
+        <a href="#gen2">Gen 2</a>
+        <a href="#gen3">Gen 3</a>
+        <a href="#gen4">Gen 4</a>
+    </div>
+</div>
+
+<div class="dropdown">
+
+    <!-- This drop down menu will display a list of pages for the different games. -->
+    <button class="gameBtn" id="gameBtn"
+        onclick="toggleGameMenu()" >Game ⬇</button>
+    
+    <div class="dropdown-content" id="gameMenu">
+        <!--<a href="ruby-sapphire.html">Ruby and Sapphire</a> -->
+        <a href="emerald.html">Emerald</a>
+
+    </div>
+</div>
+<!-- remove this later  this clears all the cache-->
+<button onclick="clearSiteCache()">
+    Clear Cache
+</button>
+        </div>
+        
+    </header>
+
+    <!-- Its stupid but i like to add a spacer at the top of a page-->
+    <div class="spacer">
+
+</div>
+
+
+<!-- Create a container for the different games -->
+<div class="container">
+
+
+    <!-- use a gen id so the pages can be navigated-->
+    <h1 class="gen" id="gen3">Gen 3</h1>
+<div class="ruby-sapphire">
+    <div class="content">
+        <h1>Ruby and Sapphire Champion</h1>
+        <p>Steven Stone</p>
+        <div class="calculate-button"><a href="ruby-sapphire.html">Calculate</a></div>
+    </div>
+</div>
+
+<div class="emerald">
+    <div class="content">
+        <h1>Emerald Champion</h1>
+        <p>Wallace</p>
+        <div class="calculate-button"><a href="emerald.html">Calculate</a></div>
+    </div>
+</div>
+
+
+</div>
+
+    
+    
+</body>
+</html>

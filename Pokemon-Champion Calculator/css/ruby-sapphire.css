@@ -1,0 +1,343 @@
+:root {
+  
+
+  --red-pokeball: #EE1515;
+  --yellow-button: #FFCB05;
+  --black-unique: #222224;
+  --white-pokeball: #F0F0F0;
+  --game-specific-color: linear-gradient(90deg, rgba(47, 50, 245, 1.00) 0%, rgba(255, 0, 4, 1.00) 100%);
+  --secondary-game-specific-color: #f0d5e0; 
+
+ 
+
+}
+@font-face {
+  font-family: PokemonFont; /* set name */
+  src: url("/fonts/pokemonFont/Pokemon Solid.ttf") format("truetype"); /* url of the font */
+}
+
+@font-face {
+  font-family: brela; /* set name */
+  src: url("/fonts/brela-font/BrelaRegular-pg9wv.ttf") format("truetype"); /* url of the font */
+}
+
+@font-face {
+  font-family: "Plak";
+  src: url("/fonts/Plak-Com-Black/Plak-Com-Black.ttf") format("truetype");
+}
+
+body {
+  font-family: "Plak", sans-serif;
+  margin: 0;
+}
+
+
+
+
+/* TYPE BOX STYLING */
+.type-box {
+  width: 90px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  /*font-family: Arial;*/
+}
+
+.type-image {
+  width: 90px;
+  height: 30px;
+  object-fit: contain;
+}
+
+html{
+  background-color: rgb(244, 233, 255);
+}
+.type-fallback {
+  background: #d3d3d3;
+  color: black;
+  border: 1px solid #999;
+}
+
+.spacer{
+  height:200px;
+}
+
+/* 
+   📦 CONTAINER */
+.pokemon-box-container{
+ width: 33.33%;
+  border: solid var(--red-pokeball) 10px;
+ margin: 5px;
+  margin-left: 25px;
+background: rgba(0, 0, 0, 0.54);
+
+}
+
+.poke-names{
+  margin: 7px;
+  color: #ffffff;
+text-align: center;
+letter-spacing: 0.05em;
+
+}
+
+
+h2{
+  color: var(--white-pokeball);
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+/* POKEBALL */
+.pokeball {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  position: relative;
+  cursor: pointer;
+  margin: 20px 5px;
+}
+
+.pokeball .top {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background: red;
+  border-top-left-radius: 120px;
+  border-top-right-radius: 120px;
+  top: 0;
+}
+
+.pokeball .bottom {
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background: white;
+  border-bottom-left-radius: 120px;
+  border-bottom-right-radius: 120px;
+  bottom: 0;
+}
+
+.pokeball .center {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background: white;
+  border: 5px solid #222;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* Spin */
+.rotation {
+  animation: rotation 0.5s linear;
+}
+
+@keyframes rotation {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* OVERLAY */
+.pokeball-wrapper {
+  position: relative;
+  width: 120px;
+}
+
+img{
+margin-left: 20px;
+}
+
+
+.controls-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  padding: 15px;
+  background: white;
+  border: 2px solid #222;
+  display: none;
+  z-index: 5;
+}
+/* E 4 section */
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.calculations h1 {
+  color: var(--red-pokeball, #ee1515);
+text-align: left;
+font-size: 60px;
+}
+
+.overall-chances{
+font-size: 75px;
+color: var(--secondary-game-specific-color);
+-webkit-text-stroke: 3px var(--black-unique);
+margin-left: 25px;
+}
+
+
+.letter-grade{
+  font-family: PokemonFont;
+  color: yellow;
+  stroke: 2px;
+  font-size: 100px;
+  margin:10px;
+}
+
+.sydney-dropdown , .phoebe-dropdown , .glacia-dropdown , .drake-dropdown , .wallice-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sydney-dropdown h1 , .phoebe-dropdown h1 , .glacia-dropdown h1, .drake-dropdown h1, .wallice-dropdown h1{
+font-size: 16px;
+}
+
+.sydney-team , .phoebe-team , .glacia-team , .drake-team , .wallice-team {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.button-section{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    width:100%;
+    padding:10px;
+    box-sizing:border-box;
+}
+.switch{
+    position:relative;
+    display:inline-block;
+    width:160px;
+    height:80px;
+}
+
+.nuzlock-switch span{
+color: var(--white-pokeball, #f0f0f0);
+text-align: center;
+font-size: 40px;
+}
+
+.switch input{
+    display:none;
+}
+
+.slider{
+    position:absolute;
+    inset:0;
+
+    background:#ccc;
+    border-radius:50px;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.slider img{
+
+    position:absolute;
+
+    width:64px;
+    height:64px;
+
+    left:0px;
+    top:4px;
+
+    transition:.3s;
+
+    border-radius:50%;
+}
+
+.switch input:checked + .slider{
+    background: var(--game-specific-color);
+}
+
+.switch input:checked + .slider img{
+    transform:translateX(58px) 
+    rotate(180deg);
+    
+}
+
+/* the Close button */
+.close-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: var(--game-specific-color);
+  color: var(--secondary-game-specific-color);
+  border: solid var(--white-pokeball) 1px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.calculator-section{
+    margin: 20px;
+  background-color: var(--white-pokeball);
+  border: solid rgba(var(--red-pokeball), 20%) 20px;
+  
+}
+
+/* Sprite  triggers */
+#sprite {
+  width:150px;
+  margin-top:10px;
+  cursor: pointer;
+  display: none;
+}
+
+
+
+
+
+
+
+
+body{
+      background-image: url("../images/Hydregon-webpage-size.jpg");
+    background-repeat: no-repeat;
+     background-attachment: fixed;   
+background-size: cover;
+}
+
+
+  /* mobile Stles */
+@media only screen and (max-width: 800px) {
+  .team-grid {
+  display: block;
+  flex-wrap: wrap;
+}
+
+.sydney-team , .phoebe-team , .glacia-team , .drake-team , .wallice-team {
+    display: block;
+  flex-wrap: wrap;
+}
+
+.pokemon-box-container{
+ width: 50%;
+ margin: 0 auto;
+ margin-bottom: 35px;
+}
+
+header{
+height:150px;
+ 
+}
+
+
+}
